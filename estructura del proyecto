@@ -1,0 +1,10 @@
+
+com.tuempresa.electronica
+│
+├── controller
+│     └── ProductoController.java
+│
+├── service
+│     └── GeneradorService.java
+│
+└── ElectronicaApplication.java}

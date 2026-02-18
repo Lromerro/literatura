@@ -1,0 +1,19 @@
+package com.tuempresa.electronica.controller;
+
+import org.springframework.web.bind.annotation.*;
+import org.springframework.beans.factory.annotation.Autowired;
+
+import com.tuempresa.electronica.service.GeneradorService;
+
+@RestController
+@RequestMapping("/api/productos")
+public class ProductoController {
+
+    @Autowired
+    private GeneradorService generadorService;
+
+    @GetMapping("/generar")
+    public String generar() {
+        return generadorService.generarProductos();
+    }
+}
